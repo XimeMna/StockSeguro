@@ -314,10 +314,10 @@ hr{
 
 
 #robot1{
-  width: 450px;
-  position: fixed;
-  bottom: -250px;
-  border: 0;
+    width: 350px;
+    position: fixed;
+    bottom: -200px;
+    border: 0;
 }
 
 #robot2{
