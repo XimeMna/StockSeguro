@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body> 
+    <header class="cabecera">
+    <div class="texto_titulo">Producto  :  <span id="nombre_producto"></span></div>
+    
+   
+    <div class="botones">
+        <img id="boton_inicio" class="iconos" src="img/casa.png" alt="Configuracion">
+    </div>
+    </header>
+    <div class="linea_cabecera"></div>
+ 
+    <div class="contenedor_datos_producto">
+        <p>Shock Actual</p>
+        <span class="caja_texto_datos" id="stock_actual"></span>
+    </div>
+
+    <div class="contenedor_datos_producto">
+        <p>Promedio de Venta</p>
+        <span class="caja_texto_datos" id="promedio_venta"></span>
+    </div>
+
+    <div class="contenedor_datos_producto">
+        <p>Duracion Estimada</p>
+        <span class="caja_texto_datos" id="duracion_estimada"></span>
+    </div>
+
+    <hr>
+
+    <div class="contenedor_venta">
+        <button class="botones_venta" id="boton_venta">Venta</button>
+        <button class="botones_venta" id="boton_agregar">Agregar</button>
+    </div>
+
+
+    <div id="contenedor_venta" style="display: none;">
+        <div class="texto_venta"><label>Cantidad Vendida</label></div>
+        <div class="input_venta_producto"><input id="input_venta" type="number"></div>
+
+        <div class="contenedor_botones_pruducto">
+        <button id="boton_guardar_venta" style="background-color: #22C55E;">Guardar</button>
+        <button class="boton_cancelar_producto"  style="background-color: #EF4444;">Cancelar</button>
+        </div>   
+    </div>
+
+    <div id="contenedor_agregar" style="display: none;">
+        <div class="texto_venta"><label>Cantidad Agregada</label></div>
+        <div class="input_venta_producto"><input id="input_agregar" type="number"></div>
+
+        <div class="contenedor_botones_pruducto">
+        <button id="boton_guardar_agregar" style="background-color: #22C55E;">Guardar</button>
+        <button class="boton_cancelar_producto"  style="background-color: #EF4444;">Cancelar</button>
+        </div>   
+    </div>
+
+    <img src="img/robot3.png" id="robot3">
+
+    <script src="producto.js"></script>
+</body>
+</html>

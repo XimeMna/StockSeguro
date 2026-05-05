@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo Producto</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="cabecera">
+        <div class="titulo">
+            <img class="icono_nuevo" src="img/nuevo.png" alt="Agregar">
+            <div class="texto_titulo">Nuevo Producto</div>
+        </div>      
+    </header>
+    <div class="linea_cabecera"></div>
+ 
+
+
+    <div class="contenedor_datos_producto">
+        <p class="texto_id">ID:</p><span id="producto_id"></span>
+    </div>
+    
+    <div class="contenedor_datos_producto">
+        <p>Nombre del Producto</p>
+        <input class="caja_texto_datos" type="text" id="nombre_producto_nuevo">
+    </div>
+
+    <div class="contenedor_datos_producto">
+        <p>Cantidad</p>
+        <input class="caja_texto_datos" type="number" min="0" id="cantidad_producto_nuevo">
+    </div>
+
+    <div class="contenedor_datos_producto">
+        <p>Cantidad Minima</p>
+        <input class="caja_texto_datos" type="number" min="0" id="cantidad_min_producto_nuevo">
+    </div>
+
+    <div class="contenedor_botones_pruducto_nuevo">
+        <button id="boton_guardar" class="botones_producto_nuevo" style="background-color: #22C55E;">Guardar</button>
+        <button id="boton_cancelar" class="botones_producto_nuevo" style="background-color: #EF4444;">Cancelar</button>
+    </div>
+
+    <img src="img/robot2.png" id="robot2">
+    
+    <script src="nuevo_producto.js"></script>
+</body>
+</html> 

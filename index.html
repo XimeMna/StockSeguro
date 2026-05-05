@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Inventario</title>   
+</head>
+<body>
+ 
+    <header class="cabecera">
+    <div class="texto_titulo">StockSeguro</div>
+    
+    <div class="buscador_contenedor">
+        <input type="text" class="buscador" placeholder="Buscar...">
+        <img class="lupa" src="img/lupa.png" alt="Busqueda">
+    </div>
+    
+    <div class="botones">  
+        <button id="boton_agregar_nuevo" class="producto_nuevo">Nuevo Producto <img class="icono_agregar" src="img/cancelar.png"></button>
+        <img class="iconos" src="img/bandera-roja.png" id="ordenar">
+        <img class="iconos" src="img/sobre.png" alt="Mensajes" id="notificaciones">
+        <img class="iconos" src="img/configuraciones.png" alt="Configuracion">
+    </div>
+    </header>
+    <div class="linea_cabecera"></div>
+
+    <div class="contenedor-productos" id="texto_productos">
+        <label>ID</label>
+        <label>Productos</label>
+        <label>Shock</label>
+        <label>Estado</label>
+    </div>
+
+    <div id="lista_productos" class="contenedor-productos"></div>
+
+    <img src="img/signo-de-mas.png" id="icono_añadir">
+
+    <img src="img/robot1.png" id="robot1">
+
+    <script src="index.js"></script>
+    
+</body>
+</html>
